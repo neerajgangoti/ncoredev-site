@@ -70,3 +70,6 @@ h2{font-size:clamp(1.6rem,3vw,2.3rem);letter-spacing:-.01em;margin-bottom:10px}
 .flinks{display:flex;flex-wrap:wrap;justify-content:center;gap:18px}
 .flinks a{display:inline-flex;align-items:center;gap:6px;text-decoration:none}
 .flinks a:hover{color:var(--blue)}
+.nav nav a{padding:8px 16px;border-radius:999px;transition:background .2s,color .2s}
+.nav nav a.active{background:var(--grad);color:#fff}
+.nav nav a.active:hover{color:#fff}

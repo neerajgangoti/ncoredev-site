@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Nav from "../components/Nav";
 import Lessons from "../components/Lessons";
 import { WhatsAppIcon, EmailIcon } from "../components/Icons";
 
@@ -35,16 +36,7 @@ const learn = [
 export default function Home() {
   return (
     <>
-      <header className="nav">
-        <a href="#top" className="brand"><Image src="/logo.png" alt="NCoreDev" width={170} height={52} priority /></a>
-        <nav>
-          <a href="#learn">What you learn</a>
-          <a href="#courses">Courses</a>
-          <a href="#module-1">Module 1</a>
-          <a href="#contact">Contact</a>
-        </nav>
-        <a className="btn sm" href={waLink("Hi Neeraj, I want to join a course at NCoreDev.")}><WhatsAppIcon size={18} /> WhatsApp us</a>
-      </header>
+      <Nav waHref={waLink("Hi Neeraj, I want to join a course at NCoreDev.")} />
 
       <main id="top">
         <section className="hero">
@@ -54,7 +46,7 @@ export default function Home() {
             <p className="lead">Learn programming, web development, Python, AI and machine learning through practical tutorials and real-world projects. Beginner, student or working developer, there is a batch for you.</p>
             <div className="cta">
               <a className="btn" href="#courses">See all courses</a>
-              <a className="btn ghost" href="#module-1">Preview Module 1</a>
+              <a className="btn ghost" href="#modules">Preview Modules</a>
             </div>
             <p className="motto">Learn. Code. Build. Grow.</p>
           </div>
@@ -104,17 +96,17 @@ export default function Home() {
           </div>
         </section>
 
-        <section id="module-1" className="sec module">
+        <section id="modules" className="sec module">
           <div>
-            <h2>Module 1: Web Development Foundations</h2>
-            <p className="sub">The starting point for every web track. No prior coding experience needed.</p>
+            <h2>Modules</h2>
+            <p className="sub">Start with Module 1: Web Development Foundations, the starting point for every web track. No prior coding experience needed.</p>
             <dl className="facts">
               <div><dt>Duration</dt><dd>2 weeks</dd></div>
               <div><dt>Lessons</dt><dd>5</dd></div>
               <div><dt>Project</dt><dd>Portfolio page</dd></div>
               <div><dt>Language</dt><dd>Hindi + English</dd></div>
             </dl>
-            <a className="btn" href={waLink("Hi Neeraj, I want to enrol for Module 1.")}><WhatsAppIcon /> Enrol in Module 1</a>
+            <a className="btn" href={waLink("Hi Neeraj, I want to enrol for Module 1.")}><WhatsAppIcon /> Enrol now</a>
           </div>
           <Lessons lessons={lessons} />
         </section>
