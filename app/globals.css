@@ -73,3 +73,30 @@ h2{font-size:clamp(1.6rem,3vw,2.3rem);letter-spacing:-.01em;margin-bottom:10px}
 .nav nav a{padding:8px 16px;border-radius:999px;transition:background .2s,color .2s}
 .nav nav a.active{background:var(--grad);color:#fff}
 .nav nav a.active:hover{color:#fff}
+html,body{overflow-x:hidden}
+.hero>*,.module>*{min-width:0}
+.burger{display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--alt);cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px;padding:0}
+.burger span{display:block;width:20px;height:2px;border-radius:2px;background:var(--ink);transition:transform .2s,opacity .2s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+@media (max-width:860px){
+  .nav{gap:10px}
+  .burger{display:flex}
+  .nav nav{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:6px;padding:14px 5vw 20px;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:0 20px 30px -20px rgba(10,18,64,.35)}
+  .nav nav.open{display:flex}
+  .nav nav a{padding:14px 18px;font-size:1rem;border-radius:12px}
+  .hero{padding:40px 5vw 56px;gap:32px}
+  .lesson ul{padding-left:52px}
+}
+@media (max-width:520px){
+  .brand img{height:36px}
+  .btn.sm .lbl{display:none}
+  .btn.sm{padding:10px 12px}
+  .cta .btn{width:100%;justify-content:center;text-align:center}
+  .facts{grid-template-columns:1fr 1fr;gap:10px}
+  .lmeta{display:none}
+  .code{padding:16px}
+  .code pre{font-size:.75rem}
+  .wa-float{width:52px;height:52px;right:14px;bottom:14px}
+}
